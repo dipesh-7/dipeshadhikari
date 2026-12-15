@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dipesh Adhikari – SEO Specialist</title>
+<meta name="search" content="Personal portfolio website of Dipesh Adhikari, an SEO specialist based in Nepal. The hero is styled like a Google search result. Visitors read his experience, skills, client websites and contact links. Also known as an SEO resume site or freelance marketer portfolio.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#f5f7fb; --surface:#ffffff; --ink:#18212f; --muted:#5a6678; --line:#dbe1ea;
+  --link:#1a4fd6; --url:#17703f; --mark:#ffe58a;
+  --head:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0f1520;--surface:#172030;--ink:#e8edf5;--muted:#9aa7ba;--line:#2a3548;--link:#8ab0ff;--url:#6fd19a;--mark:#5c4a0b;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0f1520;--surface:#172030;--ink:#e8edf5;--muted:#9aa7ba;--line:#2a3548;--link:#8ab0ff;--url:#6fd19a;--mark:#5c4a0b;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
+a{color:var(--link)}
+a:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+nav{position:relative;display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0}
+nav b{font:700 1.1rem var(--head)}
+.burger{width:44px;height:44px;border:1px solid var(--line);background:var(--surface);border-radius:10px;display:grid;place-content:center;gap:5px;cursor:pointer}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);transition:transform .2s,opacity .2s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.burger:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.menu{position:absolute;right:0;top:100%;min-width:14rem;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.5rem;display:flex;flex-direction:column;z-index:20;box-shadow:0 14px 30px -16px rgba(20,40,90,.5)}
+.menu[hidden]{display:none}
+.menu a{padding:.65rem .9rem;border-radius:8px;color:var(--ink);text-decoration:none;font-weight:500}
+.menu a:hover{background:var(--bg)}
+h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0}
+h2{font-size:clamp(1.6rem,3vw,2.1rem);margin-bottom:1.5rem}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+.hero{padding:2.5rem 0 4rem}
+.hero h1{font-size:clamp(2.4rem,6vw,4rem);max-width:15ch;margin-bottom:.75rem}
+.hero .lead{color:var(--muted);max-width:40rem;margin:0 0 2rem}
+.serp{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.4rem 1.5rem;max-width:44rem;box-shadow:0 10px 30px -18px rgba(20,40,90,.45)}
+.serp .src{display:flex;align-items:center;gap:.6rem;font-size:.85rem;color:var(--muted)}
+.serp .ico{width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:700 .8rem var(--head)}
+.serp .u{color:var(--url)}
+.serp h3{font:500 1.35rem/1.3 var(--head);color:var(--link);margin:.45rem 0}
+.serp p{margin:0;color:var(--muted);font-size:.98rem}
+mark{background:var(--mark);color:inherit;padding:0 .15em;border-radius:3px}
+.sitelinks{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:.9rem;font-size:.92rem}
+.cta{display:flex;gap:.75rem;margin-top:1.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.2rem;border-radius:8px;font-weight:500;text-decoration:none;border:1px solid var(--ink)}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn.alt{color:var(--ink)}
+.result{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:2rem;align-items:center}
+.growth{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.5rem}
+.growth svg{width:100%;height:auto;display:block}
+.growth small{color:var(--muted)}
+.niches{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.25rem}
+.niche{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.4rem}
+.niche h3{font-size:1.2rem;margin-bottom:.4rem}
+.niche p{color:var(--muted);margin:0 0 .8rem;font-size:.97rem}
+.niche ul{margin:0;padding-left:1.1rem;font-size:.97rem}
+.niche li{margin-bottom:.35rem}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:1rem;max-width:40rem;margin:0 0 1.75rem}
+.form label{display:grid;gap:.35rem;font-weight:500;font-size:.95rem}
+.form .full{grid-column:1/-1}
+.form input,.form textarea{font:inherit;padding:.7rem .8rem;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}
+.form input:focus-visible,.form textarea:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.form button{justify-self:start;cursor:pointer;font:inherit;font-weight:500}
+#st{margin:0;color:var(--muted);align-self:center}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.25rem}
+.skills div{border-left:3px solid var(--link);padding-left:1rem}
+.skills h3{font-size:1.05rem;margin-bottom:.35rem}
+.skills p{margin:0;color:var(--muted);font-size:.97rem}
+.sites{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:.6rem 1.5rem}
+.sites a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);font-weight:500}
+.sites a span{display:block;font-weight:400;font-size:.85rem;color:var(--url)}
+.sites a:hover{color:var(--link)}
+.edu{margin:0}
+footer{padding:3rem 0 2.5rem;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}
+.contact a{font-size:1.15rem;margin-right:1.5rem}
+@media(max-width:720px){
+  .result{grid-template-columns:1fr}
+  .form{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <b>Dipesh Adhikari</b>
+  <button class="burger" id="bg" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <div class="menu" id="menu" hidden><a href="#impact">Impact</a><a href="#niches">Niche experience</a><a href="#skills">Skills</a><!-- <a href="#sites">Client sites</a> --> <a href="#contact">Contact</a></div>
+</nav>
+
+<header class="hero">
+  <h1>I help websites get found on Google.</h1>
+  <p class="lead">I’m an SEO specialist with 3+ years of experience in technical, on-page, local and content SEO for clients in the USA and Australia. I started in technical audits and migrations. My work is built around results: more qualified organic traffic, stronger service pages and clear monthly reporting.</p>
+  <div class="serp" aria-label="Search result style summary">
+    <div class="src"><span class="ico">D</span><span>Dipesh Adhikari<br><span class="u">portfolio › seo-specialist</span></span></div>
+    <h3>Dipesh Adhikari – SEO Specialist | Technical, On-Page &amp; Local SEO</h3>
+    <p>Results-focused <mark>SEO specialist</mark> in Nepal. Technical audits, <mark>keyword research</mark>, semantic SEO, migrations and organic growth for B2C businesses across ecommerce, legal, dental, signage and more.</p>
+    <div class="sitelinks"><a href="#impact">Impact</a><a href="#niches">Niches</a><a href="#skills">Skills</a><!--<a href="#sites">Client sites</a> --></div>
+  </div>
+  <div class="cta">
+    <a class="btn main" href="#contact">Send a message</a>
+    <a class="btn alt" href="https://www.linkedin.com/in/dipesh-adhikari-a21853214/" rel="noopener">View LinkedIn</a>
+  </div>
+</header>
+
+<section id="impact">
+  <h2>How organic growth builds</h2>
+  <div class="result">
+    <div>
+      <h3 style="margin-bottom:.6rem;font-size:1.4rem">Growth is gradual, then it compounds</h3>
+      <p>SEO takes time. The first months go to audits and technical fixes. Then improved and new pages start to rank, and each gain builds on the last. I track progress every month in Google Search Console and GA4.</p>
+    </div>
+    <div class="growth">
+      <svg viewBox="0 0 400 215" role="img" aria-label="Line chart: monthly organic clicks start flat, then rise gradually over 12 months of SEO work">
+        <text x="40" y="14" fill="var(--muted)" font-size="11">Monthly organic clicks</text>
+        <line x1="40" y1="170" x2="380" y2="170" stroke="var(--line)" stroke-width="2"/>
+        <line x1="102" y1="30" x2="102" y2="170" stroke="var(--line)" stroke-dasharray="4 4"/>
+        <line x1="225" y1="30" x2="225" y2="170" stroke="var(--line)" stroke-dasharray="4 4"/>
+        <path d="M40,170 L40,144 L71,144 L102,139 L133,131 L164,121 L195,113 L225,115 L256,100 L287,84 L318,71 L349,56 L380,40 L380,170 Z" fill="var(--link)" opacity=".12"/>
+        <polyline points="40,144 71,144 102,139 133,131 164,121 195,113 225,115 256,100 287,84 318,71 349,56 380,40" fill="none" stroke="var(--link)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <circle cx="380" cy="40" r="5" fill="var(--link)"/>
+        <text x="71" y="190" text-anchor="middle" fill="var(--muted)" font-size="11">Fixes</text>
+        <text x="163" y="190" text-anchor="middle" fill="var(--muted)" font-size="11">Content and pages</text>
+        <text x="302" y="190" text-anchor="middle" fill="var(--muted)" font-size="11">Compounding growth</text>
+        <text x="210" y="208" text-anchor="middle" fill="var(--muted)" font-size="11">12 months of SEO work</text>
+      </svg>
+      <small>Illustrative example of typical organic growth, not a specific client’s data.</small>
+    </div>
+  </div>
+</section>
+
+<section id="niches">
+  <h2>Experience by niche</h2>
+  <div class="niches">
+    <div class="niche"><h3>HVAC and home services</h3><p>Local businesses that win jobs from “near me” searches.</p><ul><li>Service and location page optimization</li><li>Google Business Profile and local search targeting</li><li>Keyword research around urgent, high-intent queries</li></ul></div>
+    <div class="niche"><h3>Dental</h3><p>Practices that need new patients from their local area.</p><ul><li>Treatment page structure and internal linking</li><li>Local SEO and Business Profile optimization</li><li>Technical fixes for crawling and indexing</li></ul></div>
+    <div class="niche"><h3>Law firms</h3><p>Competitive practice areas where trust and relevance matter.</p><ul><li>Practice-area pages built on search intent</li><li>Semantic SEO and entity mapping</li><li>Content planning for topical coverage</li></ul></div>
+    <div class="niche"><h3>Your Money or Your Life (YMYL)</h3><p>Insurance, advisory and other sites where accuracy and trust decide rankings.</p><ul><li>Clear, accurate service content</li><li>Clean site structure and technical health</li><li>Monthly, quarterly and annual reporting</li></ul></div>
+    <div class="niche"><h3>Ecommerce</h3><p>Online stores with large catalogs and many URLs.</p><ul><li>Redirect, canonical and indexation fixes</li><li>Site migrations with URL mapping and validation</li><li>Page-size and image optimization</li></ul></div>
+    <div class="niche"><h3>Signage, security and automotive</h3><p>Product and service businesses in the USA and Australia.</p><ul><li>Service-page and semantic SEO for a US signage business</li><li>Keyword targeting and weekly SEO content</li><li>CCTV, motorcycle and automotive sites</li></ul></div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><h3>Technical SEO</h3><p>Crawlability, indexation, redirects, canonicals, site structure, page size and migrations.</p></div>
+    <div><h3>On-page and content</h3><p>Keyword research, search-intent mapping, service pages, semantic SEO, entity mapping, topical relevance.</p></div>
+    <div><h3>Local SEO</h3><p>Google Business Profile optimization and local search strategy.</p></div>
+    <div><h3>Analytics and reporting</h3><p>GA4, Google Search Console, Tag Manager event tracking, monthly to annual reports.</p></div>
+    <div><h3>Tools</h3><p>Semrush, Screaming Frog, Google Search Console, GA4, Google Tag Manager, Google Ads.</p></div>
+    <div><h3>Working style</h3><p>Manage several sites independently, work with international clients and mentor junior team members.</p></div>
+  </div>
+</section>
+
+<!-- <section id="sites">
+  <h2>Websites I have worked on</h2>
+  <ul class="sites">
+    <li><a href="https://www.cloudavize.com/" rel="noopener">Cloudavize<span>cloudavize.com</span></a></li>
+    <li><a href="https://www.finoit.com/" rel="noopener">Finoit<span>finoit.com</span></a></li>
+    <li><a href="https://www.fieldcircle.com/" rel="noopener">Field Circle<span>fieldcircle.com</span></a></li>
+    <li><a href="https://budgetplumbingcentre.com.au/" rel="noopener">Budget Plumbing<span>budgetplumbingcentre.com.au</span></a></li>
+    <li><a href="https://vehicleinspectionperth.com.au/" rel="noopener">Vehicle Inspection Perth<span>vehicleinspectionperth.com.au</span></a></li>
+    <li><a href="https://westphalian.com.au/" rel="noopener">Westphalian Insurance<span>westphalian.com.au</span></a></li>
+    <li><a href="https://boutiqueadvisers.com.au/" rel="noopener">Boutique Advisors<span>boutiqueadvisers.com.au</span></a></li>
+    <li><a href="https://filmartgallery.com/" rel="noopener">Film Art Gallery<span>filmartgallery.com</span></a></li>
+    <li><a href="https://ameauto.com.au/" rel="noopener">AME Automotive<span>ameauto.com.au</span></a></li>
+    <li><a href="https://gelblaster.co.uk/" rel="noopener">Gelblaster<span>gelblaster.co.uk</span></a></li>
+    <li><a href="https://britishcustoms.com/" rel="noopener">British Customs<span>britishcustoms.com</span></a></li>
+    <li><a href="https://glthemes.com/" rel="noopener">Glthemes<span>glthemes.com</span></a></li>
+    <li><a href="https://www.rapidalarms.com.au/" rel="noopener">Rapid Alarms<span>rapidalarms.com.au</span></a></li>
+    <li><a href="https://medstarmedia.com/" rel="noopener">Medstar Media<span>medstarmedia.com</span></a></li>
+  </ul>
+</section> -->
+
+<section id="education">
+  <h2>Education</h2>
+  <p class="edu"><b>Bachelor’s Degree in Computer Application (BCA)</b><br>Orchid International College, 2018 – 2023</p>
+</section>
+
+<section id="contact">
+  <h2>Let’s talk about your rankings</h2>
+  <p>Tell me about your website and goals. Sending opens your email app with the message filled in.</p>
+  <form id="cf" class="form" novalidate>
+    <label>Name<input name="fname" required autocomplete="name"></label>
+    <label>Email<input type="email" name="femail" required autocomplete="email"></label>
+    <label class="full">Phone<input type="tel" name="fphone" autocomplete="tel"></label>
+    <label class="full">How can I help?<textarea name="fmsg" rows="4"></textarea></label>
+    <button class="btn main" type="submit">Send message</button>
+    <p id="st" role="status"></p>
+  </form>
+  <p class="contact"><a href="mailto:dipeshadhikari.dev@gmail.com">dipeshadhikari.dev@gmail.com</a><a href="https://www.linkedin.com/in/dipesh-adhikari-a21853214/" rel="noopener">LinkedIn</a></p>
+</section>
+</div>
+<footer><div class="wrap">© 2026 Dipesh Adhikari. Based in Bagmati, Nepal.</div></footer>
+<script>
+const bg=document.getElementById('bg'),menu=document.getElementById('menu');
+function setMenu(o){bg.setAttribute('aria-expanded',String(o));menu.hidden=!o}
+bg.addEventListener('click',()=>setMenu(menu.hidden));
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+document.getElementById('cf').addEventListener('submit',e=>{
+  e.preventDefault();
+  const f=e.target.elements,st=document.getElementById('st');
+  const n=f.fname.value.trim(),em=f.femail.value.trim(),ph=f.fphone.value.trim(),ms=f.fmsg.value.trim();
+  if(!n||!/^\S+@\S+\.\S+$/.test(em)){st.textContent='Enter your name and a valid email address.';return}
+  const body='Name: '+n+'\nEmail: '+em+'\nPhone: '+(ph||'not given')+'\n\n'+ms;
+  st.textContent='Opening your email app…';
+  window.location.href='mailto:dipeshadhikari.dev@gmail.com?subject='+encodeURIComponent('SEO enquiry from '+n)+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
